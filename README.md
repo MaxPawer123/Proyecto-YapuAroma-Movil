@@ -16,6 +16,23 @@ Surge en el contexto del proyecto universitario de cooperación agropecuaria a f
 
 Su enfoque **offline-first** permite registrar información localmente en zonas con conectividad limitada y sincronizarla cuando se recupera el acceso a internet. Anteriormente, el proyecto fue denominado AgroConecta durante su desarrollo.
 
+## 🎬 Videos del proyecto
+
+Conoce el proyecto de cooperación agropecuaria y la propuesta tecnológica Yapu Aroma a través de los siguientes recursos audiovisuales.
+
+### Presentación del proyecto
+
+[![Ver video de presentación del proyecto en YouTube](https://img.youtube.com/vi/j8GqMQWbbYE/hqdefault.jpg)](https://youtu.be/j8GqMQWbbYE?si=Q2RZXBFE4lO6kQgS)
+
+[▶ Ver presentación del proyecto en YouTube](https://youtu.be/j8GqMQWbbYE?si=Q2RZXBFE4lO6kQgS)
+
+### Videotutoriales de Yapu Aroma
+
+| Recurso | Video |
+| --- | --- |
+| Videotutorial 1 | [▶ Ver tutorial en YouTube Shorts](https://youtube.com/shorts/KCSW5Yrjh_A?si=PxXhEpKsmlOPUcEp) |
+| Videotutorial 2 | [▶ Ver tutorial en YouTube Shorts](https://youtube.com/shorts/Vc0Q782yOVw?si=VZbFBkWHvdef1IWN) |
+
 ## Funcionalidades
 
 | Módulo | Descripción |
@@ -126,8 +143,8 @@ package.json
 - Acceso a una API de desarrollo Yapu Aroma para probar las funciones remotas.
 
 ```bash
-git clone https://github.com/MaxPawer123/Proyecto-AgroConecta-Movil.git
-cd Proyecto-AgroConecta-Movil
+git clone https://github.com/MaxPawer123/Proyecto-YapuAroma-Movil.git
+cd Proyecto-YapuAroma-Movil
 npm install
 ```
 
